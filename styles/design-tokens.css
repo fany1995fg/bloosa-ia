@@ -1,0 +1,78 @@
+/* Removed conflicting Tailwind imports that were duplicated in globals.css */
+
+:root {
+  /* Bloosa Brand Tokens */
+  --b-primary: #6347f4;
+  --b-secondary: #3bc641;
+  --b-buttons: #1f1f1f;
+  --b-danger: #f03d3d;
+  --b-warning: #e09400;
+  --b-success: #0baa60;
+  --b-info: #0084ff;
+  --b-bg: #0b0b0c;
+  --b-bg-2: #111214;
+  --b-fg: #ececf1;
+  --b-fg-2: #b9bcc6;
+  --b-border: #24252a;
+
+  /* Semantic Aliases */
+  --fg-primary: var(--b-fg);
+  --fg-secondary: var(--b-fg-2);
+  --bg-app: var(--b-bg);
+  --bg-surface: var(--b-bg-2);
+  --brand: var(--b-primary);
+  --accent: var(--b-secondary);
+  --interactive: var(--b-buttons);
+  --interactive-hover: color-mix(in oklab, var(--b-buttons) 90%, white);
+  --border: var(--b-border);
+  --success: var(--b-success);
+  --warning: var(--b-warning);
+  --danger: var(--b-danger);
+  --info: var(--b-info);
+}
+
+/* Typography */
+.font-display {
+  font-family: var(--font-sf-pro-expanded), system-ui, sans-serif;
+}
+
+/* Component Styles */
+.btn-primary {
+  background-color: var(--brand);
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.btn-primary:hover {
+  background-color: color-mix(in oklab, var(--brand) 90%, black);
+}
+
+.btn-secondary {
+  background-color: var(--accent);
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.btn-secondary:hover {
+  background-color: color-mix(in oklab, var(--accent) 90%, black);
+}
+
+/* Focus styles for accessibility */
+*:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+
+/* Minimum hit area for touch targets */
+.touch-target {
+  min-height: 44px;
+  min-width: 44px;
+}
